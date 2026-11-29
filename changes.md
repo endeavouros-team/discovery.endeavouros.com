@@ -14,4 +14,6 @@
    
    https://youtu.be/DK02tibZtDw
 
+   <img width="1051" height="755" alt="screenshot_2026-11-29_12-51-59" src="https://github.com/user-attachments/assets/1923e2f9-5106-4bde-b966-99851f36b8ca" />
+
 ---
