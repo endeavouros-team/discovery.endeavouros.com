@@ -23,10 +23,12 @@ The following table shows the correspondence between the selections and `reflect
 |---|---|---|
 | Include https mirrors | `--protocol` | Include mirrors that use https protocol. |
 | Include http mirrors | `--protocol` | Include mirrors that use http protocol. |
-| Use /etc/reflector-auto.conf |  | If package `reflector-auto` is installed, you may automatically re-use its configuration file.<br />More information under **Configuration file(s)** below.<br />*Note*: starting with version 1.5-1 this selection is no more available. |
+| Use /etc/reflector-auto.conf |  | If package `reflector-auto` is installed, you may automatically re-use its configuration file. More information under **Configuration file(s)** below.[^reflector-auto] |
 | Max hours from latest mirror sync | `--age` | Accept only mirrors that have been synchronized with the *master* mirror within the last given number of hours. |
 | Sort by | `--sort` | How to sort/rank the resulting list of mirrors. The best mirrors will be placed in the beginning of the list of mirrors. |
 | Max number of mirrors | `--number` | Return at most the given number of mirrors. |
+
+[^reflector-auto]: Starting with version 1.5-1 this selection is no longer available.
 
 Command
 
@@ -67,7 +69,7 @@ As the example shows, the country specifications can be country names (`Canada, 
 
 Note also that file `/etc/reflector-auto.conf` (from the obsolete command `reflector-auto`) is supported if it exists and /etc/reflector-simple.conf does not. Support for the other configuration file was removed at the end of the year 2020.
 
-More information about the configuration file(s) is here:  
+More information about the configuration file(s) is here:
 [https://github.com/endeavouros-team/PKGBUILDS/tree/master/reflector-simple](https://github.com/endeavouros-team/PKGBUILDS/tree/master/reflector-simple)
 
 ---
