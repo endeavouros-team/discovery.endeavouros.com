@@ -1,11 +1,17 @@
 ## Changelog for look and feel changes in CSS / plugins etc.
 
 **[29. nov 2026] joekamprad:**
+
 1. New gallery.astro: [discovery.endeavouros.com/astro/src/components/Gallery.astro](https://github.com/endeavouros-team/discovery.endeavouros.com/blob/main/astro/src/components/Gallery.astro)
+   
    https://youtu.be/Q4ZhZa-ebn8
-2. Table css: [discovery.endeavouros.com/astro/src/styles/brand.css](https://github.com/endeavouros-team/discovery.endeavouros.com/blob/b5ed5a3d62d0bce8681388eabcad4ada11a9e9bd/astro/src/styles/brand.css#L79)
+   
+3. Table css: [discovery.endeavouros.com/astro/src/styles/brand.css](https://github.com/endeavouros-team/discovery.endeavouros.com/blob/b5ed5a3d62d0bce8681388eabcad4ada11a9e9bd/astro/src/styles/brand.css#L79)
+   
    <img width="565" height="350" alt="screenshot_2026-11-29_12-34-42" src="https://github.com/user-attachments/assets/32086cf1-29dd-4044-80d8-b0f741d59c8e" />
-3. Youtube inline viewer: [discovery.endeavouros.com/astro/src/components/YouTube.astro](https://github.com/endeavouros-team/discovery.endeavouros.com/blob/main/astro/src/components/YouTube.astro)
+   
+5. Youtube inline viewer: [discovery.endeavouros.com/astro/src/components/YouTube.astro](https://github.com/endeavouros-team/discovery.endeavouros.com/blob/main/astro/src/components/YouTube.astro)
+   
    https://youtu.be/DK02tibZtDw
 
 ---
