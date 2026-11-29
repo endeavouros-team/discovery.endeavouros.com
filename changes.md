@@ -3,7 +3,9 @@
 **[29. nov 2026] joekamprad:**
 
 1. New gallery.astro: [discovery.endeavouros.com/astro/src/components/Gallery.astro](https://github.com/endeavouros-team/discovery.endeavouros.com/blob/main/astro/src/components/Gallery.astro)
-   
+
+   <img width="1004" height="723" alt="screenshot_2026-11-29_12-52-57" src="https://github.com/user-attachments/assets/27ecb909-d2d7-4949-a00e-0d72274f7de1" />
+
    https://youtu.be/Q4ZhZa-ebn8
    
 3. Table css: [discovery.endeavouros.com/astro/src/styles/brand.css](https://github.com/endeavouros-team/discovery.endeavouros.com/blob/b5ed5a3d62d0bce8681388eabcad4ada11a9e9bd/astro/src/styles/brand.css#L79)
