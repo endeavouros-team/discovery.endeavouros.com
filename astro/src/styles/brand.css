@@ -100,3 +100,22 @@
   height: auto;
   border-radius: 0.35rem;
 }
+
+/* Tables: full grid, header row and zebra rows, built on the same grey ramp as
+   everything else so both themes follow the palette above. gray-7 is left out
+   on purpose, since only the light theme defines it. Starlight keeps tables as
+   display:block with overflow:auto, which is what makes wide ones scroll on a
+   phone instead of breaking the layout, so display is not touched here. */
+.sl-markdown-content :is(th, td) {
+  border: 1px solid var(--sl-color-gray-6);
+  padding: 0.5rem 0.75rem;
+  vertical-align: top;
+}
+
+.sl-markdown-content thead th {
+  background: var(--sl-color-gray-5);
+}
+
+.sl-markdown-content tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--sl-color-gray-6) 45%, transparent);
+}
