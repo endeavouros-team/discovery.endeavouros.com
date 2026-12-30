@@ -26,7 +26,7 @@ This article will guide you through the setup of game launchers on Arch Linux.
 
 📖 **TL;DR**
 
-1. Enable **Proton** in **Steam play**.
+1. **Proton** is already on. Steam Play is always enabled on Linux.
 2. Check your game in **[protondb](https://www.protondb.com/)** for game state / recommendations.
 3. Problems? Try **[GloriousEggroll](https://github.com/GloriousEggroll/proton-ge-custom/releases)** or **[TK-Glitch](https://github.com/Frogging-Family/wine-tkg-git/releases)** engines or see full **[4.4 Problems](#4-problems)** section.
 
@@ -61,12 +61,9 @@ yay -S game-devices-udev
 ```
 
 1. Launch client and login to your account.
-2. Enable **Proton** to play Windows games with Linux Steam;
-   - Steam -> Settings -> Steam Play
-   - ✓ Enable Steam Play for supported titles.
-   - ✓ Enable Steam Play for all other titles.
-   - ▾ **Run other titles with...**  
-(here you can choose a **Proton** version which will be used globally)
+2. **Proton** is already on. To pick the version used by default:
+   - Steam -> Settings -> Compatibility
+   - ▾ **Default compatibility tool**
 
 ### 2. Install games
 
@@ -92,14 +89,14 @@ To configure **Proton** through Environment variables, which you may see in **pr
 `DXVK_HUD=full %command%`
 - Install additional original Windows libraries with **Winetricks** (if required), where [appid] is your game id:  
 (look up **[steamdb](https://steamdb.info/)** if in doubt)  
-`WINEPREFIX="~/.steam/root/steamapps/compatdata/[appid]/pfx/" winetricks "win7"`
+`WINEPREFIX="$HOME/.steam/root/steamapps/compatdata/[appid]/pfx/" winetricks "win7"`
 
 To use specific version of **Proton** for specific game (may be useful if latest has problems);
 
 1. Select game title on left panel.
 2. Right 🖱 Button -> Properties
-   - ✓ Force the use of a specific Steam Play compatibility tool.
-   - ▾ From dropdown menu choose **Proton** engine.
+   - Compatibility -> ▾ **Select compatibility tool** -> choose **Proton** engine. Choose **Default** to undo it.
+   - Switching a native Linux game to **Proton**? Back up your saves first: [where each version keeps its saves](https://steamvaults.org/blog/steam-linux-native-vs-proton-build#saves).
 
 Install custom **Proton** engine;  
 (eg. **[GloriousEggroll](https://github.com/GloriousEggroll/proton-ge-custom/releases)** or **[TK-Glitch](https://github.com/Frogging-Family/wine-tkg-git/releases)**)
